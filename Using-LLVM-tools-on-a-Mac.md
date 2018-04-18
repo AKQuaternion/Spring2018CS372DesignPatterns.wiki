@@ -1,0 +1,14 @@
+# Installation:
+Install [homebrew](https://brew.sh/) if you don't already have it installed.
+
+`% brew install llvm` will install clang and all the llvm tools. But because these are different than the Xcode installed versions of clang, they will not be in your path, so any time you want to use them you will need to update your path in your current terminal session:
+
+`% export PATH=/usr/local/Cellar/llvm/6.0.0/bin/:/usr/local/Cellar/llvm/6.0.0/share/clang:"${PATH}"`
+
+You will then be able to run `% clang-tidy` (or other llvm tools) or `% run-clang-tidy.py`.
+
+(Actually, I think I ran into some error where a Python module was missing before running the latter, but I was able to install it with brew or something like that.)
+
+For information on things clang-tidy can check, see the [docs](http://clang.llvm.org/extra/clang-tidy/).
+
+I found [this post](https://www.kdab.com/clang-tidy-part-1-modernize-source-code-using-c11c14/) helpful when setting things up.
