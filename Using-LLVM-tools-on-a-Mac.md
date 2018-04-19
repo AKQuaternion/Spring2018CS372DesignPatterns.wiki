@@ -12,3 +12,7 @@ You will then be able to run `% clang-tidy` (or other llvm tools) or `% run-clan
 For information on things clang-tidy can check, see the [docs](http://clang.llvm.org/extra/clang-tidy/).
 
 I found [this post](https://www.kdab.com/clang-tidy-part-1-modernize-source-code-using-c11c14/) helpful when setting things up.
+
+# Usage
+Navigate to your cmake build directory and do a
+`% cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1 /path/to/src` which will build the `compile_commands.json` file. Move this file to your source directory, navigate to your source directory. You are now ready to run `clang-tidy` on a specific file, or `run-clang-tidy.py` to run clang-tidy on all of your source files.
