@@ -17,4 +17,4 @@ I found [this post](https://www.kdab.com/clang-tidy-part-1-modernize-source-code
 Navigate to your cmake build directory and do a
 `% cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1 /path/to/src` which will build the `compile_commands.json` file. Move this file to your source directory, navigate to your source directory. You are now ready to run `clang-tidy` on a specific file, or `run-clang-tidy.py` to run clang-tidy on all of your source files.
 
-It's often easier to use a .clang-tidy file instead of typing your checks on the command line all the time. 4f35116a2a58436c8adeb8033b697f6f is my current .clang-tidy file.
+It's often easier to use a .clang-tidy file instead of typing your checks on the command line all the time. Here is my current [.clang-tidy](https://gist.github.com/AKQuaternion/4f35116a2a58436c8adeb8033b697f6f) file.
