@@ -5,9 +5,9 @@ Install [homebrew](https://brew.sh/) if you don't already have it installed.
 
 `% export PATH=/usr/local/Cellar/llvm/6.0.0/bin/:/usr/local/Cellar/llvm/6.0.0/share/clang:"${PATH}"`
 
-You will then be able to run `% clang-tidy` (or other llvm tools) or `% run-clang-tidy.py`.
+You will then be able to run `% clang-tidy somefile.cpp` (or other llvm tools.)
 
-(Actually, I think I ran into some error where a Python module was missing before running the latter, but I was able to install it with brew or something like that.)
+To run clang-tidy on all of the source in your project, use the script `% run-clang-tidy.py`. You will probably have to `%brew install libyaml` first.
 
 For information on things clang-tidy can check, see the [docs](http://clang.llvm.org/extra/clang-tidy/).
 
