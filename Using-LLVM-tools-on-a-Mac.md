@@ -7,7 +7,7 @@ Install [homebrew](https://brew.sh/) if you don't already have it installed.
 
 You will then be able to run `% clang-tidy somefile.cpp` (or other llvm tools.)
 
-To run clang-tidy on all of the source in your project, use the script `% run-clang-tidy.py`. You will probably have to `%brew install libyaml` first.
+To run clang-tidy on all of the source in your project, use the script `% run-clang-tidy.py`. You will probably have to `%brew install libyaml` and `%sudo python -m easy_install pyyaml` first.
 
 For information on things clang-tidy can check, see the [docs](http://clang.llvm.org/extra/clang-tidy/).
 
